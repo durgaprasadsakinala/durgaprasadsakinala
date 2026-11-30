@@ -1,69 +1,61 @@
 <div align="center">
 
-# Hi, I'm Durga Prasad 👋
+# Hey, I'm Durga 👋
 
-### Software Engineer | Generative AI & Machine Learning Developer
+### I make AI workflows useful—not just clever.
 
-Building practical AI-powered applications, Python services, and reliable data pipelines.
+**Software Engineer · GenAI & ML Developer · Chennai, India**
 
-[LinkedIn](https://linkedin.com/in/durgaprasad2403/) · Chennai, India
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/durgaprasad2403/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?logo=github&logoColor=white)](https://github.com/durgaprasadsakinala)
 
 </div>
 
 ---
 
-## About Me
+## What I’m into
 
-I'm a Software Engineer at Tata Consultancy Services with 2 years of experience developing Python backend services and production data pipelines for financial services. I'm especially interested in **Generative AI and machine learning**—turning LLMs, data, and well-designed APIs into useful products.
+I build Python services and data pipelines—and lately, I’m focused on putting **LLMs to work on real problems**. At TCS, I work on financial-services systems, from streaming telemetry to AI-assisted incident analysis.
 
-- 🤖 Building LLM-powered workflows, including incident analysis and structured report generation
-- 🐍 Experienced with Python, FastAPI, REST APIs, and SQL
-- ☁️ Maintaining streaming data pipelines on Google Cloud Platform
-- 🔭 Exploring RAG, embeddings, vector search, and practical ML applications
-- 📍 Based in Chennai, India
+**A few things I’ve helped make happen:**
 
-## Featured Projects
+- 🧹 **89% fewer metrics** in a telemetry catalog through automated analysis
+- 💸 **$60K estimated annual savings** from reducing unused and high-cardinality metrics
+- ⚡ **7 streaming pipelines** processing Kafka logs into near-real-time observability data
+- 🤖 **Less manual incident reporting** with an LLM-powered ServiceNow workflow
 
-### [Telemetry Metrics Analyzer (Seerometry)](https://github.com/durgaprasadsakinala)
-**Python · FastAPI · Pydantic · SQLAlchemy · MySQL · Datadog API**
+## Things I’ve built
 
-Built REST endpoints and batch analysis workflows to identify unused and high-cardinality telemetry metrics. The analysis reduced a metrics catalog from 97K to 11K (89%) and telemetry ingestion by 29%, while reducing manual governance effort by 80%.
+<details>
+<summary><strong>🔎 Telemetry Metrics Analyzer</strong> · Python, FastAPI, MySQL, Datadog</summary>
+<br>
+Built APIs and batch analysis to find unused and high-cardinality metrics. Helped reduce a catalog from 97K to 11K metrics and cut telemetry ingestion by 29%.
+</details>
 
-### AI-Driven Incident Analytics Pipeline
-**Python · LLMs · MCP · ServiceNow**
+<details>
+<summary><strong>🤖 AI Incident Analytics</strong> · Python, LLMs, MCP, ServiceNow</summary>
+<br>
+Built a workflow that collects and cleans incident data, then uses an LLM to create structured reports. A dashboard makes incident trends and recurring issues easier to spot.
+</details>
 
-Created a workflow that retrieves incident data through a ServiceNow MCP server, normalizes inconsistent text fields, and uses an LLM to generate structured incident reports. A companion dashboard presents volume trends, priorities, categories, and recurring issues.
+## My toolkit
 
-## Experience
+**Build:** Python · FastAPI · Pydantic · SQLAlchemy · REST APIs · SQL  
+**AI & data:** LLM workflows · MCP · embeddings · RAG concepts · pandas · NumPy · scikit-learn  
+**Pipelines & cloud:** Kafka · Apache Beam · Dataflow · BigQuery · Airflow · GCP  
+**Ship & observe:** Docker · Kubernetes · Jenkins · OpenTelemetry · Datadog
 
-**Software Engineer — Tata Consultancy Services**  
-*Data & Observability Platform · Financial Services Client · Jan 2025–Present*
+<details>
+<summary><strong>More about me</strong></summary>
+<br>
 
-- Develop Python/FastAPI services using Pydantic and SQLAlchemy to audit Datadog metrics; the initiative helped cut the metric catalog by 89%, with estimated annual savings of $60K.
-- Maintain seven Apache Beam and Google Cloud Dataflow streaming pipelines processing Kafka logs into metrics and traces near real time.
-- Build LLM-enabled incident automation integrated with a ServiceNow MCP server.
-- Support a business-critical SQL collector used to calculate daily Total Payment Volume (TPV) for financial reporting.
-- Deploy containerized services with Docker and Kubernetes (GKE), using Jenkins CI/CD; instrument services with OpenTelemetry and Datadog.
+- 💼 Software Engineer at **Tata Consultancy Services** (Jan 2025–present)
+- 🎓 B.Tech in Electronics and Communication Engineering, **Amrita Vishwa Vidyapeetham** (2024)
+- 📜 Microsoft Certified: Azure AI Engineer Associate (AI-102)
+- 📜 GCP Big Data and Analytics — Edureka
 
-## Skills
+</details>
 
-**Generative AI & ML:** LLM workflows, Hugging Face Transformers, embeddings, vector search, RAG concepts, MCP, pandas, NumPy, scikit-learn  
-**Backend:** Python, FastAPI, Pydantic, SQLAlchemy, REST APIs, microservices, SQL, MySQL  
-**Data Engineering:** Apache Beam, Apache Kafka, Google Cloud Dataflow, BigQuery, Airflow, batch and streaming pipelines  
-**Cloud & DevOps:** Google Cloud Platform, GKE, Cloud Run, Cloud Storage, Docker, Kubernetes, Jenkins, Git, Linux  
-**Observability:** OpenTelemetry, Datadog (metrics, logs, traces)  
-**Other:** Java 8, OOP, data structures and algorithms, system design fundamentals
+## Let’s connect
 
-## Certifications & Education
-
-- **Microsoft Certified: Azure AI Engineer Associate (AI-102)**
-- **GCP Big Data and Analytics** — Edureka
-- **B.Tech, Electronics and Communication Engineering** — Amrita Vishwa Vidyapeetham, 2024 · CGPA 8.12/10
-
----
-
-<div align="center">
-
-📫 Connect with me on [LinkedIn](https://linkedin.com/in/durgaprasad2403/)
-
-</div>
+Interested in **GenAI, ML, or building useful developer tools**? [Find me on LinkedIn](https://linkedin.com/in/durgaprasad2403/) or [explore my GitHub projects](https://github.com/durgaprasadsakinala?tab=repositories).
